@@ -1,0 +1,6 @@
+aiogram==3.13.0
+yt-dlp
+google-generativeai
+cohere
+aiosqlite
+python-dotenv
